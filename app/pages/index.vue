@@ -1,3 +1,11 @@
+<script setup>
+import Chatbot from '~/components/Chatbot.vue'
+
+useHead({
+  title: 'Home',
+});
+</script>
+
 <template>
   <div>
     <HeroSection id="hero"/>
@@ -7,11 +15,7 @@
     <DonateSection id="donate"/>
     <ImageGallery id="gallery" />
     <!-- <ContactSection /> -->
+    <Chatbot />
   </div>
 </template>
 
-<script setup>
-useHead({
-  title: 'Home',
-});
-</script>
